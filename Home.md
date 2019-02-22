@@ -15,3 +15,4 @@ Welcome to the project-tech wiki!
 [Link](www.kaancenik.nl)
 
 ![picture alt](http://www.brightlightpictures.com/assets/images/portfolio/thethaw_header.jpg "Title is optional")
+![](http://www.brightlightpictures.com/assets/images/portfolio/thethaw_header.jpg)
