@@ -1,0 +1,1 @@
+:copyright: 2019 Kaan Cenik. All Rights Reserved
