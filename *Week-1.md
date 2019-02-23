@@ -1,6 +1,0 @@
-List of content:
-* 
-* 
-* 
-* 
-
